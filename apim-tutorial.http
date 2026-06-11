@@ -1,0 +1,18 @@
+@apim_tutorial_HostAddress = http://localhost:5116
+
+GET {{apim_tutorial_HostAddress}}/
+Accept: application/json
+
+###
+
+POST {{apim_tutorial_HostAddress}}/api/register
+Content-Type: application/json
+
+{
+  "firstName": "Ada",
+  "lastName": "Lovelace",
+  "email": "ada@example.com",
+  "phoneNumber": "555-0100"
+}
+
+###
